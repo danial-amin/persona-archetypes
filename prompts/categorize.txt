@@ -1,0 +1,25 @@
+You will receive:
+1. A data appendix (JSON) — source rows from the user's research
+2. A taxonomy — the categorization dimensions for this study
+
+## Task
+Identify distinct user segments (archetypes) in the data that align with the taxonomy dimensions.
+
+For each archetype provide:
+- `id` — snake_case identifier (e.g. archetype_01)
+- `label` — human-readable segment name
+- `dimensions` — object mapping dimension id → value observed in this segment
+- `summary` — 2-4 sentences describing the segment, grounded in the data
+- `evidence` — list of `{source_file, row_id}` pointers to supporting rows
+
+## Constraints
+- Create between {min_archetypes} and {max_archetypes} archetypes
+- Every archetype must cite at least one evidence row
+- Do not invent participants or quotes not present in the appendix
+- Segments must be meaningfully distinct on the taxonomy dimensions
+
+## Output
+Return ONLY valid JSON:
+{
+  "archetypes": [ ... ]
+}

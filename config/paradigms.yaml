@@ -1,0 +1,18 @@
+# Persona paradigms from personas-paradigm (see docs/PARADIGMS.md).
+# Prompt files: prompts/paradigms/<id>.txt
+
+default: engaging
+
+enabled:
+  - engaging
+  - goal-driven
+  - proto
+  - role-based
+
+# narrative = prose (.txt); structured = JSON per structured-output-instructions.txt
+output_formats:
+  - narrative
+  - structured
+
+# Injected into paradigm prompts as [PRODUCT]
+product: "AI systems where developers design for accuracy versus fairness in recommendation (REC) and automated decision-making (ADM) scenarios"

@@ -1,0 +1,29 @@
+# Archetype taxonomy and segment definitions.
+#
+# 1. Define your categorization dimensions below.
+# 2. Leave archetypes empty and run: python -m persona_archetypes categorize
+#    OR fill archetypes manually with evidence links from your data appendix.
+#
+# See docs/STRATEGY.md for the full workflow.
+
+taxonomy:
+  description: >
+    Replace this with your study-specific categorization scheme.
+    Dimensions are the axes along which you segment users in your data.
+  dimensions:
+    - id: example_dimension
+      label: Example dimension
+      description: What this axis measures in your data
+      values: []  # optional allowed values, e.g. [low, medium, high]
+
+archetypes: []
+# Example (after categorization):
+# archetypes:
+#   - id: archetype_01
+#     label: Cautious early adopter
+#     dimensions:
+#       example_dimension: medium
+#     summary: Segment description grounded in your data.
+#     evidence:
+#       - source_file: interviews.csv
+#         row_id: participant_003

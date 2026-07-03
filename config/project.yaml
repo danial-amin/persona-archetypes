@@ -1,0 +1,20 @@
+name: persona-archetypes
+description: >
+  Personas from user-provided data, segmented by a custom archetype taxonomy,
+  rendered through multiple persona paradigms.
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  appendix_file: data/processed/data_appendix.json
+
+outputs_dir: outputs
+
+generation:
+  model_env: ANTHROPIC_MODEL
+  max_tokens_env: ANTHROPIC_MAX_TOKENS
+  personas_per_archetype: 1
+
+categorization:
+  min_archetypes: 2
+  max_archetypes: 8
