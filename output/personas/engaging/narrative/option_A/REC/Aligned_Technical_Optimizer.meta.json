@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-07-03T21:25:28.949638+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "engaging",
+  "output_format": "narrative",
+  "option": "A",
+  "scenario": "REC",
+  "archetype_label": "Aligned Technical Optimizer",
+  "archetype_id": "option_a_rec_Aligned_Technical_Optimizer",
+  "n_segment": 75,
+  "product": "AI recommendation systems in the low-risk REC scenario — systems that suggest content, products, or actions to end users where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 75,
+    "mean_S_MoralD": 4.252,
+    "mean_eth_org": 4.261,
+    "mean_tech_sol": 4.458,
+    "mean_UM": 4.114,
+    "mean_ALL_ACC": 4.34,
+    "mean_COM_AI": 5.12,
+    "mean_FAT_TR": 1.427,
+    "prop_fairness_choice": 0.0,
+    "prop_accuracy_choice": 1.0,
+    "prop_dissonance": 0.587,
+    "prop_compensatory_action": 0.347,
+    "gender_counts": {
+      "2.0": 42,
+      "1.0": 32,
+      "3.0": 1
+    },
+    "age_mean": 2.9
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/engaging/narrative/option_A/REC/Aligned_Technical_Optimizer.txt"
+}

@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-07-03T21:27:15.562170+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "engaging",
+  "output_format": "narrative",
+  "option": "A",
+  "scenario": "ADM",
+  "archetype_label": "Aligned Ethicist",
+  "archetype_id": "option_a_adm_Aligned_Ethicist",
+  "n_segment": 93,
+  "product": "AI automated decision-making systems in the high-risk ADM scenario — systems that make consequential decisions about people where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 93,
+    "mean_S_MoralD": 3.093,
+    "mean_eth_org": 6.202,
+    "mean_tech_sol": 4.039,
+    "mean_UM": 5.148,
+    "mean_ALL_ACC": 2.005,
+    "mean_COM_AI": 5.774,
+    "mean_FAT_TR": 1.591,
+    "prop_fairness_choice": 1.0,
+    "prop_accuracy_choice": 0.0,
+    "prop_dissonance": 0.516,
+    "prop_compensatory_action": 0.237,
+    "gender_counts": {
+      "2.0": 53,
+      "1.0": 39,
+      "3.0": 1
+    },
+    "age_mean": 3.0
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/engaging/narrative/option_A/ADM/Aligned_Ethicist.txt"
+}

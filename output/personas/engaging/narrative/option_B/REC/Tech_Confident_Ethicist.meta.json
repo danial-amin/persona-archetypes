@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-07-03T21:29:37.200527+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "engaging",
+  "output_format": "narrative",
+  "option": "B",
+  "scenario": "REC",
+  "archetype_label": "Tech-Confident Ethicist",
+  "archetype_id": "option_b_rec_Tech_Confident_Ethicist",
+  "n_segment": 57,
+  "product": "AI recommendation systems in the low-risk REC scenario — systems that suggest content, products, or actions to end users where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 57,
+    "mean_S_MoralD": 4.27,
+    "mean_eth_org": 5.407,
+    "mean_tech_sol": 5.345,
+    "mean_UM": 4.702,
+    "mean_ALL_ACC": 2.254,
+    "mean_COM_AI": 5.404,
+    "mean_FAT_TR": 1.456,
+    "prop_fairness_choice": 1.0,
+    "prop_accuracy_choice": 0.0,
+    "prop_dissonance": 0.404,
+    "prop_compensatory_action": 0.193,
+    "gender_counts": {
+      "2.0": 32,
+      "1.0": 25
+    },
+    "age_mean": 2.9
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/engaging/narrative/option_B/REC/Tech_Confident_Ethicist.txt"
+}

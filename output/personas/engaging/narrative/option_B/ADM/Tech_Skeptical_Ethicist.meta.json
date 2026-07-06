@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-07-03T21:32:58.357041+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "engaging",
+  "output_format": "narrative",
+  "option": "B",
+  "scenario": "ADM",
+  "archetype_label": "Tech-Skeptical Ethicist",
+  "archetype_id": "option_b_adm_Tech_Skeptical_Ethicist",
+  "n_segment": 109,
+  "product": "AI automated decision-making systems in the high-risk ADM scenario — systems that make consequential decisions about people where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 109,
+    "mean_S_MoralD": 2.521,
+    "mean_eth_org": 5.154,
+    "mean_tech_sol": 3.0,
+    "mean_UM": 4.819,
+    "mean_ALL_ACC": 1.894,
+    "mean_COM_AI": 5.174,
+    "mean_FAT_TR": 1.45,
+    "prop_fairness_choice": 1.0,
+    "prop_accuracy_choice": 0.0,
+    "prop_dissonance": 0.477,
+    "prop_compensatory_action": 0.211,
+    "gender_counts": {
+      "2.0": 65,
+      "1.0": 43,
+      "3.0": 1
+    },
+    "age_mean": 3.1
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/engaging/narrative/option_B/ADM/Tech_Skeptical_Ethicist.txt"
+}

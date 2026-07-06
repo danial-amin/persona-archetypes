@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-07-03T21:31:14.499996+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "engaging",
+  "output_format": "narrative",
+  "option": "B",
+  "scenario": "REC",
+  "archetype_label": "Tech-Skeptical Optimizer",
+  "archetype_id": "option_b_rec_Tech_Skeptical_Optimizer",
+  "n_segment": 50,
+  "product": "AI recommendation systems in the low-risk REC scenario — systems that suggest content, products, or actions to end users where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 50,
+    "mean_S_MoralD": 3.188,
+    "mean_eth_org": 4.828,
+    "mean_tech_sol": 3.17,
+    "mean_UM": 4.543,
+    "mean_ALL_ACC": 4.29,
+    "mean_COM_AI": 5.18,
+    "mean_FAT_TR": 1.58,
+    "prop_fairness_choice": 0.0,
+    "prop_accuracy_choice": 1.0,
+    "prop_dissonance": 0.58,
+    "prop_compensatory_action": 0.3,
+    "gender_counts": {
+      "2.0": 27,
+      "1.0": 23
+    },
+    "age_mean": 2.7
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/engaging/narrative/option_B/REC/Tech_Skeptical_Optimizer.txt"
+}

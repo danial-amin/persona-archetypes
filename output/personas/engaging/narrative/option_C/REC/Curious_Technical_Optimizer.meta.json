@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-07-03T21:34:40.018207+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "engaging",
+  "output_format": "narrative",
+  "option": "C",
+  "scenario": "REC",
+  "archetype_label": "Curious Technical Optimizer",
+  "archetype_id": "option_c_rec_Curious_Technical_Optimizer",
+  "n_segment": 59,
+  "product": "AI recommendation systems in the low-risk REC scenario — systems that suggest content, products, or actions to end users where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 59,
+    "mean_S_MoralD": 3.722,
+    "mean_eth_org": 5.766,
+    "mean_tech_sol": 4.715,
+    "mean_UM": 5.45,
+    "mean_ALL_ACC": 4.636,
+    "mean_COM_AI": 5.831,
+    "mean_FAT_TR": 1.661,
+    "prop_fairness_choice": 0.0,
+    "prop_accuracy_choice": 1.0,
+    "prop_dissonance": 0.712,
+    "prop_compensatory_action": 0.397,
+    "gender_counts": {
+      "2.0": 30,
+      "1.0": 29
+    },
+    "age_mean": 3.0
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/engaging/narrative/option_C/REC/Curious_Technical_Optimizer.txt"
+}

@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-07-03T21:33:30.454731+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "engaging",
+  "output_format": "narrative",
+  "option": "B",
+  "scenario": "ADM",
+  "archetype_label": "Tech-Skeptical Optimizer",
+  "archetype_id": "option_b_adm_Tech_Skeptical_Optimizer",
+  "n_segment": 38,
+  "product": "AI automated decision-making systems in the high-risk ADM scenario — systems that make consequential decisions about people where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 38,
+    "mean_S_MoralD": 3.378,
+    "mean_eth_org": 4.963,
+    "mean_tech_sol": 3.14,
+    "mean_UM": 4.474,
+    "mean_ALL_ACC": 4.579,
+    "mean_COM_AI": 5.0,
+    "mean_FAT_TR": 1.553,
+    "prop_fairness_choice": 0.0,
+    "prop_accuracy_choice": 1.0,
+    "prop_dissonance": 0.553,
+    "prop_compensatory_action": 0.263,
+    "gender_counts": {
+      "2.0": 24,
+      "1.0": 14
+    },
+    "age_mean": 2.7
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/engaging/narrative/option_B/ADM/Tech_Skeptical_Optimizer.txt"
+}

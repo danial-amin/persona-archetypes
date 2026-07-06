@@ -12,4 +12,3 @@ build/
 data/processed/*.json
 outputs/**/*.json
 !outputs/.gitkeep
-output/

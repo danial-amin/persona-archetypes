@@ -1,0 +1,97 @@
+option,scenario,outcome,outcome_col,archetype_col,reference_category,n,converged,warning,term,coef,p_value
+A,REC,dissonance,rec_dissonance_binary,archetype_A_REC,Aligned Technical Optimizer,278,True,,"C(archetype_A_REC, Treatment(reference='Aligned Technical Optimizer'))[T.Aligned Ethicist]",-0.9977537821309566,0.005517524430905717
+A,REC,dissonance,rec_dissonance_binary,archetype_A_REC,Aligned Technical Optimizer,278,True,,"C(archetype_A_REC, Treatment(reference='Aligned Technical Optimizer'))[T.Solo Ethicist]",-0.9201865971527654,0.012137168366176166
+A,REC,dissonance,rec_dissonance_binary,archetype_A_REC,Aligned Technical Optimizer,278,True,,"C(archetype_A_REC, Treatment(reference='Aligned Technical Optimizer'))[T.Solo Technical Optimizer]",0.17796095390754058,0.6251644613963833
+A,REC,dissonance,rec_dissonance_binary,archetype_A_REC,Aligned Technical Optimizer,278,True,,Gender,-0.6588848478717095,0.00908285668316929
+A,REC,dissonance,rec_dissonance_binary,archetype_A_REC,Aligned Technical Optimizer,278,True,,Age,-0.0018997710133396854,0.985998584609342
+A,REC,dissonance,rec_dissonance_binary,archetype_A_REC,Aligned Technical Optimizer,278,True,,EDU,0.08909677551777195,0.4504401460281863
+A,REC,dissonance,rec_dissonance_binary,archetype_A_REC,Aligned Technical Optimizer,278,True,,COM_AI,-0.03517691687473378,0.7406682454619198
+A,REC,dissonance,rec_dissonance_binary,archetype_A_REC,Aligned Technical Optimizer,278,True,,FAT_TR,0.25502416261124783,0.3583779193577612
+A,REC,compensatory,rec_compensatory_binary,archetype_A_REC,Aligned Technical Optimizer,277,True,,"C(archetype_A_REC, Treatment(reference='Aligned Technical Optimizer'))[T.Aligned Ethicist]",-0.8698448438096787,0.03778926663823242
+A,REC,compensatory,rec_compensatory_binary,archetype_A_REC,Aligned Technical Optimizer,277,True,,"C(archetype_A_REC, Treatment(reference='Aligned Technical Optimizer'))[T.Solo Ethicist]",-1.1212806131859716,0.014592006149312123
+A,REC,compensatory,rec_compensatory_binary,archetype_A_REC,Aligned Technical Optimizer,277,True,,"C(archetype_A_REC, Treatment(reference='Aligned Technical Optimizer'))[T.Solo Technical Optimizer]",0.1143168827815518,0.7626530115585346
+A,REC,compensatory,rec_compensatory_binary,archetype_A_REC,Aligned Technical Optimizer,277,True,,Gender,-0.3738767440470252,0.18846257598009541
+A,REC,compensatory,rec_compensatory_binary,archetype_A_REC,Aligned Technical Optimizer,277,True,,Age,0.19086374257434735,0.11962491874712738
+A,REC,compensatory,rec_compensatory_binary,archetype_A_REC,Aligned Technical Optimizer,277,True,,EDU,-0.04331947077666494,0.7504210448932906
+A,REC,compensatory,rec_compensatory_binary,archetype_A_REC,Aligned Technical Optimizer,277,True,,COM_AI,-0.24007931725103984,0.05481314762016605
+A,REC,compensatory,rec_compensatory_binary,archetype_A_REC,Aligned Technical Optimizer,277,True,,FAT_TR,0.9098455333367083,0.006010908774655156
+A,ADM,dissonance,adm_dissonance_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,"C(archetype_A_ADM, Treatment(reference='Aligned Technical Optimizer'))[T.Aligned Ethicist]",-0.38900738222256015,0.29220408292823785
+A,ADM,dissonance,adm_dissonance_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,"C(archetype_A_ADM, Treatment(reference='Aligned Technical Optimizer'))[T.Solo Ethicist]",-0.757852149177047,0.03984730911102352
+A,ADM,dissonance,adm_dissonance_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,"C(archetype_A_ADM, Treatment(reference='Aligned Technical Optimizer'))[T.Solo Technical Optimizer]",0.2953526676892405,0.46809740658399834
+A,ADM,dissonance,adm_dissonance_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,Gender,-0.32646479480339546,0.1933685060809629
+A,ADM,dissonance,adm_dissonance_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,Age,0.004634239162165675,0.9659316253431339
+A,ADM,dissonance,adm_dissonance_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,EDU,0.12987767194477592,0.26862884755785976
+A,ADM,dissonance,adm_dissonance_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,COM_AI,-0.2115614373916998,0.04787421685432381
+A,ADM,dissonance,adm_dissonance_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,FAT_TR,0.5348199852619075,0.05239577168590457
+A,ADM,compensatory,adm_compensatory_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,"C(archetype_A_ADM, Treatment(reference='Aligned Technical Optimizer'))[T.Aligned Ethicist]",-0.6479523299893901,0.11798213742688073
+A,ADM,compensatory,adm_compensatory_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,"C(archetype_A_ADM, Treatment(reference='Aligned Technical Optimizer'))[T.Solo Ethicist]",-0.5348608587347623,0.20167372966564878
+A,ADM,compensatory,adm_compensatory_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,"C(archetype_A_ADM, Treatment(reference='Aligned Technical Optimizer'))[T.Solo Technical Optimizer]",0.2819719994383362,0.4857088758628172
+A,ADM,compensatory,adm_compensatory_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,Gender,-0.18667910754037872,0.5026475377184496
+A,ADM,compensatory,adm_compensatory_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,Age,-0.0959152526680103,0.4343994717157065
+A,ADM,compensatory,adm_compensatory_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,EDU,0.16057921481809181,0.2451997768872637
+A,ADM,compensatory,adm_compensatory_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,COM_AI,-0.13373326066563693,0.2664305905761548
+A,ADM,compensatory,adm_compensatory_binary,archetype_A_ADM,Aligned Technical Optimizer,278,True,,FAT_TR,0.8703243219025683,0.006045263357166251
+B,REC,dissonance,rec_dissonance_binary,archetype_B_REC,Tech-Skeptical Optimizer,278,True,,"C(archetype_B_REC, Treatment(reference='Tech-Skeptical Optimizer'))[T.Tech-Confident Ethicist]",-0.8137386025951009,0.05955976523762055
+B,REC,dissonance,rec_dissonance_binary,archetype_B_REC,Tech-Skeptical Optimizer,278,True,,"C(archetype_B_REC, Treatment(reference='Tech-Skeptical Optimizer'))[T.Tech-Confident Optimizer]",-0.005358050803374005,0.9888570260487951
+B,REC,dissonance,rec_dissonance_binary,archetype_B_REC,Tech-Skeptical Optimizer,278,True,,"C(archetype_B_REC, Treatment(reference='Tech-Skeptical Optimizer'))[T.Tech-Skeptical Ethicist]",-1.1933520623287341,0.0023595223084008896
+B,REC,dissonance,rec_dissonance_binary,archetype_B_REC,Tech-Skeptical Optimizer,278,True,,Gender,-0.644518432109434,0.010666425366190689
+B,REC,dissonance,rec_dissonance_binary,archetype_B_REC,Tech-Skeptical Optimizer,278,True,,Age,0.012166111340891572,0.9116568861217388
+B,REC,dissonance,rec_dissonance_binary,archetype_B_REC,Tech-Skeptical Optimizer,278,True,,EDU,0.0913558085474817,0.4402186216131526
+B,REC,dissonance,rec_dissonance_binary,archetype_B_REC,Tech-Skeptical Optimizer,278,True,,COM_AI,-0.037988499715653226,0.715007302514008
+B,REC,dissonance,rec_dissonance_binary,archetype_B_REC,Tech-Skeptical Optimizer,278,True,,FAT_TR,0.2715398527297269,0.3226100943813768
+B,REC,compensatory,rec_compensatory_binary,archetype_B_REC,Tech-Skeptical Optimizer,277,True,,"C(archetype_B_REC, Treatment(reference='Tech-Skeptical Optimizer'))[T.Tech-Confident Ethicist]",-0.5790733444072703,0.25333304134217816
+B,REC,compensatory,rec_compensatory_binary,archetype_B_REC,Tech-Skeptical Optimizer,277,True,,"C(archetype_B_REC, Treatment(reference='Tech-Skeptical Optimizer'))[T.Tech-Confident Optimizer]",0.35186425000766186,0.38740690830057745
+B,REC,compensatory,rec_compensatory_binary,archetype_B_REC,Tech-Skeptical Optimizer,277,True,,"C(archetype_B_REC, Treatment(reference='Tech-Skeptical Optimizer'))[T.Tech-Skeptical Ethicist]",-0.9230312222404592,0.044151287189780446
+B,REC,compensatory,rec_compensatory_binary,archetype_B_REC,Tech-Skeptical Optimizer,277,True,,Gender,-0.368299500707299,0.1970212758795764
+B,REC,compensatory,rec_compensatory_binary,archetype_B_REC,Tech-Skeptical Optimizer,277,True,,Age,0.18638092130801467,0.13513225264725062
+B,REC,compensatory,rec_compensatory_binary,archetype_B_REC,Tech-Skeptical Optimizer,277,True,,EDU,-0.05234045965724205,0.7015222635649317
+B,REC,compensatory,rec_compensatory_binary,archetype_B_REC,Tech-Skeptical Optimizer,277,True,,COM_AI,-0.24045341938570378,0.048776711364626815
+B,REC,compensatory,rec_compensatory_binary,archetype_B_REC,Tech-Skeptical Optimizer,277,True,,FAT_TR,0.9636332422394404,0.003468371989584119
+B,ADM,dissonance,adm_dissonance_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,"C(archetype_B_ADM, Treatment(reference='Tech-Skeptical Optimizer'))[T.Tech-Confident Ethicist]",-0.13257923785233,0.7652967401331602
+B,ADM,dissonance,adm_dissonance_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,"C(archetype_B_ADM, Treatment(reference='Tech-Skeptical Optimizer'))[T.Tech-Confident Optimizer]",0.6898260789272793,0.11370330750680537
+B,ADM,dissonance,adm_dissonance_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,"C(archetype_B_ADM, Treatment(reference='Tech-Skeptical Optimizer'))[T.Tech-Skeptical Ethicist]",-0.2996230214289692,0.4623379432014991
+B,ADM,dissonance,adm_dissonance_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,Gender,-0.3221496723446864,0.20221801667246198
+B,ADM,dissonance,adm_dissonance_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,Age,-0.0030434531231588445,0.9779814907444132
+B,ADM,dissonance,adm_dissonance_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,EDU,0.1311696237603224,0.2606935886838929
+B,ADM,dissonance,adm_dissonance_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,COM_AI,-0.20387254478597888,0.05106762246138752
+B,ADM,dissonance,adm_dissonance_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,FAT_TR,0.6160557006477811,0.024193791611779016
+B,ADM,compensatory,adm_compensatory_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,"C(archetype_B_ADM, Treatment(reference='Tech-Skeptical Optimizer'))[T.Tech-Confident Ethicist]",-0.3288911455502485,0.5219615871295029
+B,ADM,compensatory,adm_compensatory_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,"C(archetype_B_ADM, Treatment(reference='Tech-Skeptical Optimizer'))[T.Tech-Confident Optimizer]",0.5695453959517075,0.21852844833913643
+B,ADM,compensatory,adm_compensatory_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,"C(archetype_B_ADM, Treatment(reference='Tech-Skeptical Optimizer'))[T.Tech-Skeptical Ethicist]",-0.35277300394838046,0.4488167827926758
+B,ADM,compensatory,adm_compensatory_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,Gender,-0.15373873991441778,0.5816528786758945
+B,ADM,compensatory,adm_compensatory_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,Age,-0.12304320988948393,0.32833535774264044
+B,ADM,compensatory,adm_compensatory_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,EDU,0.1684654790056268,0.22075484967003578
+B,ADM,compensatory,adm_compensatory_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,COM_AI,-0.1526650977673666,0.19840306836742527
+B,ADM,compensatory,adm_compensatory_binary,archetype_B_ADM,Tech-Skeptical Optimizer,278,True,,FAT_TR,0.8893776361207264,0.004828394835666387
+C,REC,dissonance,rec_dissonance_binary,archetype_C_REC,Rigid Technical Optimizer,278,True,,"C(archetype_C_REC, Treatment(reference='Rigid Technical Optimizer'))[T.Curious Ethicist]",-0.7281553627252777,0.022723571211457086
+C,REC,dissonance,rec_dissonance_binary,archetype_C_REC,Rigid Technical Optimizer,278,True,,"C(archetype_C_REC, Treatment(reference='Rigid Technical Optimizer'))[T.Curious Technical Optimizer]",0.7629522311288591,0.04840119156623561
+C,REC,dissonance,rec_dissonance_binary,archetype_C_REC,Rigid Technical Optimizer,278,True,,"C(archetype_C_REC, Treatment(reference='Rigid Technical Optimizer'))[T.Rigid Ethicist]",-0.887087912529381,0.01694185590716009
+C,REC,dissonance,rec_dissonance_binary,archetype_C_REC,Rigid Technical Optimizer,278,True,,Gender,-0.6374688093908085,0.011956121854911654
+C,REC,dissonance,rec_dissonance_binary,archetype_C_REC,Rigid Technical Optimizer,278,True,,Age,-0.011299702429000951,0.918191808463337
+C,REC,dissonance,rec_dissonance_binary,archetype_C_REC,Rigid Technical Optimizer,278,True,,EDU,0.11064399460183216,0.35638425996891954
+C,REC,dissonance,rec_dissonance_binary,archetype_C_REC,Rigid Technical Optimizer,278,True,,COM_AI,-0.06729854595681264,0.515285531077993
+C,REC,dissonance,rec_dissonance_binary,archetype_C_REC,Rigid Technical Optimizer,278,True,,FAT_TR,0.22003900400202714,0.42598537944550685
+C,REC,compensatory,rec_compensatory_binary,archetype_C_REC,Rigid Technical Optimizer,277,True,,"C(archetype_C_REC, Treatment(reference='Rigid Technical Optimizer'))[T.Curious Ethicist]",-0.7282476788370512,0.05127738599907169
+C,REC,compensatory,rec_compensatory_binary,archetype_C_REC,Rigid Technical Optimizer,277,True,,"C(archetype_C_REC, Treatment(reference='Rigid Technical Optimizer'))[T.Curious Technical Optimizer]",0.31133430387417393,0.4158746537096992
+C,REC,compensatory,rec_compensatory_binary,archetype_C_REC,Rigid Technical Optimizer,277,True,,"C(archetype_C_REC, Treatment(reference='Rigid Technical Optimizer'))[T.Rigid Ethicist]",-1.2853489907385038,0.010326201079450335
+C,REC,compensatory,rec_compensatory_binary,archetype_C_REC,Rigid Technical Optimizer,277,True,,Gender,-0.36662596252314983,0.19768515704381318
+C,REC,compensatory,rec_compensatory_binary,archetype_C_REC,Rigid Technical Optimizer,277,True,,Age,0.17489751737153936,0.15750009209707594
+C,REC,compensatory,rec_compensatory_binary,archetype_C_REC,Rigid Technical Optimizer,277,True,,EDU,-0.04042743466390168,0.7677120038456667
+C,REC,compensatory,rec_compensatory_binary,archetype_C_REC,Rigid Technical Optimizer,277,True,,COM_AI,-0.24220998242374475,0.0463828278618072
+C,REC,compensatory,rec_compensatory_binary,archetype_C_REC,Rigid Technical Optimizer,277,True,,FAT_TR,0.9154585710633819,0.005364907408509476
+C,ADM,dissonance,adm_dissonance_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,"C(archetype_C_ADM, Treatment(reference='Rigid Technical Optimizer'))[T.Curious Ethicist]",-0.5333366345742482,0.10198239732242993
+C,ADM,dissonance,adm_dissonance_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,"C(archetype_C_ADM, Treatment(reference='Rigid Technical Optimizer'))[T.Curious Technical Optimizer]",0.7517747451341893,0.08329286683263912
+C,ADM,dissonance,adm_dissonance_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,"C(archetype_C_ADM, Treatment(reference='Rigid Technical Optimizer'))[T.Rigid Ethicist]",-0.31771666116147623,0.3705464150131539
+C,ADM,dissonance,adm_dissonance_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,Gender,-0.3423896839309833,0.17476451769193713
+C,ADM,dissonance,adm_dissonance_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,Age,0.02473922692685825,0.823213361301296
+C,ADM,dissonance,adm_dissonance_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,EDU,0.15305152048803508,0.19184275865662903
+C,ADM,dissonance,adm_dissonance_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,COM_AI,-0.19565151724058794,0.058388442403488915
+C,ADM,dissonance,adm_dissonance_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,FAT_TR,0.6092592265177519,0.026069746198113333
+C,ADM,compensatory,adm_compensatory_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,"C(archetype_C_ADM, Treatment(reference='Rigid Technical Optimizer'))[T.Curious Ethicist]",-0.8430313848104857,0.021546387090478805
+C,ADM,compensatory,adm_compensatory_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,"C(archetype_C_ADM, Treatment(reference='Rigid Technical Optimizer'))[T.Curious Technical Optimizer]",-0.07253311929912368,0.8584972589341106
+C,ADM,compensatory,adm_compensatory_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,"C(archetype_C_ADM, Treatment(reference='Rigid Technical Optimizer'))[T.Rigid Ethicist]",-0.6777786258549111,0.0907789512096754
+C,ADM,compensatory,adm_compensatory_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,Gender,-0.19586332806417497,0.48111773934949076
+C,ADM,compensatory,adm_compensatory_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,Age,-0.08863234985467379,0.4761831424211491
+C,ADM,compensatory,adm_compensatory_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,EDU,0.17373310198177624,0.20735052725815506
+C,ADM,compensatory,adm_compensatory_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,COM_AI,-0.1249077006482559,0.2899195107579091
+C,ADM,compensatory,adm_compensatory_binary,archetype_C_ADM,Rigid Technical Optimizer,278,True,,FAT_TR,0.8782167412459589,0.005210846400992584

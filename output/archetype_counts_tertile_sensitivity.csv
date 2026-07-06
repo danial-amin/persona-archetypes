@@ -1,0 +1,25 @@
+option,scenario,archetype,n,percent,denominator_n
+A,REC,Solo Technical Optimizer,62,27.8,223
+A,REC,Aligned Technical Optimizer,58,26.01,223
+A,REC,Solo Ethicist,52,23.32,223
+A,REC,Aligned Ethicist,51,22.87,223
+A,ADM,Solo Ethicist,63,28.25,223
+A,ADM,Aligned Ethicist,60,26.91,223
+A,ADM,Solo Technical Optimizer,53,23.77,223
+A,ADM,Aligned Technical Optimizer,47,21.08,223
+B,REC,Tech-Skeptical Ethicist,77,35.65,216
+B,REC,Tech-Confident Optimizer,73,33.8,216
+B,REC,Tech-Skeptical Optimizer,33,15.28,216
+B,REC,Tech-Confident Ethicist,33,15.28,216
+B,ADM,Tech-Skeptical Ethicist,87,40.28,216
+B,ADM,Tech-Confident Optimizer,65,30.09,216
+B,ADM,Tech-Confident Ethicist,41,18.98,216
+B,ADM,Tech-Skeptical Optimizer,23,10.65,216
+C,REC,Curious Ethicist,64,30.05,213
+C,REC,Rigid Technical Optimizer,62,29.11,213
+C,REC,Rigid Ethicist,45,21.13,213
+C,REC,Curious Technical Optimizer,42,19.72,213
+C,ADM,Curious Ethicist,72,33.8,213
+C,ADM,Rigid Technical Optimizer,54,25.35,213
+C,ADM,Rigid Ethicist,53,24.88,213
+C,ADM,Curious Technical Optimizer,34,15.96,213

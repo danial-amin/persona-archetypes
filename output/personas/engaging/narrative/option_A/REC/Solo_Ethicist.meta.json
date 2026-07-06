@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-07-03T21:26:08.316873+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "engaging",
+  "output_format": "narrative",
+  "option": "A",
+  "scenario": "REC",
+  "archetype_label": "Solo Ethicist",
+  "archetype_id": "option_a_rec_Solo_Ethicist",
+  "n_segment": 71,
+  "product": "AI recommendation systems in the low-risk REC scenario — systems that suggest content, products, or actions to end users where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 71,
+    "mean_S_MoralD": 3.368,
+    "mean_eth_org": 4.313,
+    "mean_tech_sol": 3.798,
+    "mean_UM": 4.366,
+    "mean_ALL_ACC": 2.007,
+    "mean_COM_AI": 4.662,
+    "mean_FAT_TR": 1.296,
+    "prop_fairness_choice": 1.0,
+    "prop_accuracy_choice": 0.0,
+    "prop_dissonance": 0.352,
+    "prop_compensatory_action": 0.127,
+    "gender_counts": {
+      "2.0": 47,
+      "1.0": 24
+    },
+    "age_mean": 3.1
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/engaging/narrative/option_A/REC/Solo_Ethicist.txt"
+}

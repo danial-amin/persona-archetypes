@@ -1,0 +1,13 @@
+option,scenario,outcome,archetype_col,outcome_col,n,test,statistic,p_value,effect_size,notes
+A,REC,dissonance,archetype_A_REC,rec_dissonance_binary,223,chi_square,11.931882081699278,0.007620183846618524,0.23131406718092506,
+A,REC,compensatory,archetype_A_REC,rec_compensatory_binary,222,chi_square,11.442093987645308,0.009560459994965168,0.227026350691527,
+A,ADM,dissonance,archetype_A_ADM,adm_dissonance_binary,223,chi_square,4.811263916313725,0.18615061016468767,0.14688490226234144,
+A,ADM,compensatory,archetype_A_ADM,adm_compensatory_binary,223,chi_square,3.604452564475915,0.30746550861430144,0.12713561426559514,
+B,REC,dissonance,archetype_B_REC,rec_dissonance_binary,216,chi_square,25.49731721708238,1.215187483161992e-05,0.34357406081407,
+B,REC,compensatory,archetype_B_REC,rec_compensatory_binary,215,chi_square,17.049944809869583,0.0006902217178784548,0.2816062301922923,
+B,ADM,dissonance,archetype_B_ADM,adm_dissonance_binary,216,chi_square,10.66642899003636,0.013673389004863569,0.22221974641019818,
+B,ADM,compensatory,archetype_B_ADM,adm_compensatory_binary,216,chi_square,10.099398934657186,0.017739832748533302,0.21623245951831288,
+C,REC,dissonance,archetype_C_REC,rec_dissonance_binary,213,chi_square,17.290837733232152,0.0006157738717200934,0.28491690357024635,
+C,REC,compensatory,archetype_C_REC,rec_compensatory_binary,213,chi_square,11.734172897653682,0.008351527078772975,0.23471261918356223,
+C,ADM,dissonance,archetype_C_ADM,adm_dissonance_binary,213,chi_square,9.180304095073359,0.02698725657758955,0.20760544122372254,
+C,ADM,compensatory,archetype_C_ADM,adm_compensatory_binary,213,chi_square,8.604113065104112,0.03504488317777222,0.20098481788251601,

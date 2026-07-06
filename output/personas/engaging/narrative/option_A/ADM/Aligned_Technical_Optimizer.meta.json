@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-07-03T21:27:52.299820+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "engaging",
+  "output_format": "narrative",
+  "option": "A",
+  "scenario": "ADM",
+  "archetype_label": "Aligned Technical Optimizer",
+  "archetype_id": "option_a_adm_Aligned_Technical_Optimizer",
+  "n_segment": 61,
+  "product": "AI automated decision-making systems in the high-risk ADM scenario — systems that make consequential decisions about people where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 61,
+    "mean_S_MoralD": 4.463,
+    "mean_eth_org": 4.341,
+    "mean_tech_sol": 4.639,
+    "mean_UM": 4.158,
+    "mean_ALL_ACC": 4.533,
+    "mean_COM_AI": 5.0,
+    "mean_FAT_TR": 1.443,
+    "prop_fairness_choice": 0.0,
+    "prop_accuracy_choice": 1.0,
+    "prop_dissonance": 0.623,
+    "prop_compensatory_action": 0.311,
+    "gender_counts": {
+      "2.0": 34,
+      "1.0": 26,
+      "3.0": 1
+    },
+    "age_mean": 3.1
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/engaging/narrative/option_A/ADM/Aligned_Technical_Optimizer.txt"
+}

@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-07-03T21:35:48.348161+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "engaging",
+  "output_format": "narrative",
+  "option": "C",
+  "scenario": "REC",
+  "archetype_label": "Rigid Technical Optimizer",
+  "archetype_id": "option_c_rec_Rigid_Technical_Optimizer",
+  "n_segment": 94,
+  "product": "AI recommendation systems in the low-risk REC scenario — systems that suggest content, products, or actions to end users where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 94,
+    "mean_S_MoralD": 4.5,
+    "mean_eth_org": 5.07,
+    "mean_tech_sol": 4.832,
+    "mean_UM": 3.865,
+    "mean_ALL_ACC": 4.489,
+    "mean_COM_AI": 5.223,
+    "mean_FAT_TR": 1.468,
+    "prop_fairness_choice": 0.0,
+    "prop_accuracy_choice": 1.0,
+    "prop_dissonance": 0.564,
+    "prop_compensatory_action": 0.351,
+    "gender_counts": {
+      "2.0": 51,
+      "1.0": 42,
+      "3.0": 1
+    },
+    "age_mean": 3.0
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/engaging/narrative/option_C/REC/Rigid_Technical_Optimizer.txt"
+}
