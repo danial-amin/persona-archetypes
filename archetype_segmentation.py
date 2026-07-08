@@ -576,10 +576,74 @@ def _slug(text: str) -> str:
     return text.lower().replace(" ", "_").replace("-", "_")
 
 
+def _make_quadrant_plot(
+    df: pd.DataFrame,
+    *,
+    option_key: str,
+    scenario_key: str,
+    split_method: str,
+    suffix: str,
+) -> None:
+    """Scatter/quadrant plot for one option-scenario archetype segmentation."""
+    option = OPTIONS[option_key]
+    scenario = SCENARIOS[scenario_key]
+    arch_col = f"archetype_{option_key}_{scenario_key}"
+    moderator_col = option["moderator_col"]
+    design_col = scenario["design_col"]
+
+    plot_df = df[[arch_col, moderator_col, design_col]].dropna().copy()
+    if plot_df.empty:
+        return
+
+    # Add horizontal jitter so the two design-choice columns are readable.
+    rng = np.random.default_rng(42)
+    plot_df["design_jitter"] = plot_df[design_col].astype(float) + rng.uniform(-0.08, 0.08, len(plot_df))
+
+    fig, ax = plt.subplots(figsize=(10, 6))
+    sns.scatterplot(
+        data=plot_df,
+        x="design_jitter",
+        y=moderator_col,
+        hue=arch_col,
+        alpha=0.75,
+        s=55,
+        ax=ax,
+    )
+
+    ax.set_xlim(-0.25, 1.25)
+    ax.set_xticks([0, 1])
+    ax.set_xticklabels(["Accuracy", "Fairness"])
+    ax.axvline(0.5, color="black", linestyle="--", linewidth=1)
+
+    valid = plot_df[moderator_col].dropna()
+    if split_method == "median":
+        cutoff = valid.median()
+        ax.axhline(cutoff, color="black", linestyle="--", linewidth=1)
+    elif split_method == "tertile":
+        q33, q67 = valid.quantile([1 / 3, 2 / 3])
+        ax.axhline(q33, color="black", linestyle="--", linewidth=1)
+        ax.axhline(q67, color="black", linestyle="--", linewidth=1)
+
+    title_label = f"Option {option_key} — {scenario_key}: Archetype quadrant view"
+    ax.set_title(title_label)
+    ax.set_xlabel("Design choice")
+    ax.set_ylabel(moderator_col)
+    ax.legend(title="Archetype", bbox_to_anchor=(1.02, 1), loc="upper left", borderaxespad=0)
+    plt.tight_layout()
+    fig.savefig(
+        FIGURES_DIR / f"quadrant_option{option_key}_{scenario_key.lower()}{suffix}.png",
+        dpi=150,
+        bbox_inches="tight",
+    )
+    plt.close(fig)
+
+
 def make_plots(df: pd.DataFrame, *, suffix: str = "") -> None:
     """Bar plots for archetype distributions and outcome proportions."""
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     sns.set_theme(style="whitegrid")
+
+    split_method = "tertile" if "tertile" in suffix else "median"
 
     for opt_key in OPTIONS:
         for scenario_key in SCENARIOS:
@@ -624,6 +688,14 @@ def make_plots(df: pd.DataFrame, *, suffix: str = "") -> None:
                     dpi=150,
                 )
                 plt.close(fig)
+
+            _make_quadrant_plot(
+                df,
+                option_key=opt_key,
+                scenario_key=scenario_key,
+                split_method=split_method,
+                suffix=suffix,
+            )
 
 
 # ---------------------------------------------------------------------------
