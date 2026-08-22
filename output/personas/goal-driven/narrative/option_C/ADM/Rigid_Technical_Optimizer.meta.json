@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-08-22T09:24:47.605836+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "goal-driven",
+  "output_format": "narrative",
+  "option": "C",
+  "scenario": "ADM",
+  "archetype_label": "Rigid Technical Optimizer",
+  "archetype_id": "option_c_adm_Rigid_Technical_Optimizer",
+  "n_segment": 78,
+  "product": "AI automated decision-making systems in the high-risk ADM scenario — systems that make consequential decisions about people where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 78,
+    "mean_S_MoralD": 4.505,
+    "mean_eth_org": 5.2,
+    "mean_tech_sol": 4.872,
+    "mean_UM": 3.89,
+    "mean_ALL_ACC": 4.679,
+    "mean_COM_AI": 5.179,
+    "mean_FAT_TR": 1.513,
+    "prop_fairness_choice": 0.0,
+    "prop_accuracy_choice": 1.0,
+    "prop_dissonance": 0.628,
+    "prop_compensatory_action": 0.372,
+    "gender_counts": {
+      "2.0": 41,
+      "1.0": 36,
+      "3.0": 1
+    },
+    "age_mean": 3.1
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/goal-driven/narrative/option_C/ADM/Rigid_Technical_Optimizer.txt"
+}

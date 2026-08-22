@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-08-22T09:18:27.098091+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "goal-driven",
+  "output_format": "narrative",
+  "option": "A",
+  "scenario": "ADM",
+  "archetype_label": "Solo Ethicist",
+  "archetype_id": "option_a_adm_Solo_Ethicist",
+  "n_segment": 85,
+  "product": "AI automated decision-making systems in the high-risk ADM scenario — systems that make consequential decisions about people where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 85,
+    "mean_S_MoralD": 3.362,
+    "mean_eth_org": 4.247,
+    "mean_tech_sol": 3.776,
+    "mean_UM": 4.293,
+    "mean_ALL_ACC": 2.253,
+    "mean_COM_AI": 4.824,
+    "mean_FAT_TR": 1.306,
+    "prop_fairness_choice": 1.0,
+    "prop_accuracy_choice": 0.0,
+    "prop_dissonance": 0.435,
+    "prop_compensatory_action": 0.176,
+    "gender_counts": {
+      "2.0": 55,
+      "1.0": 30
+    },
+    "age_mean": 2.9
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/goal-driven/narrative/option_A/ADM/Solo_Ethicist.txt"
+}

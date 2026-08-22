@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-08-22T09:18:50.396401+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "goal-driven",
+  "output_format": "narrative",
+  "option": "A",
+  "scenario": "ADM",
+  "archetype_label": "Solo Technical Optimizer",
+  "archetype_id": "option_a_adm_Solo_Technical_Optimizer",
+  "n_segment": 68,
+  "product": "AI automated decision-making systems in the high-risk ADM scenario — systems that make consequential decisions about people where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 68,
+    "mean_S_MoralD": 4.178,
+    "mean_eth_org": 6.344,
+    "mean_tech_sol": 5.076,
+    "mean_UM": 4.759,
+    "mean_ALL_ACC": 4.934,
+    "mean_COM_AI": 5.676,
+    "mean_FAT_TR": 1.618,
+    "prop_fairness_choice": 0.0,
+    "prop_accuracy_choice": 1.0,
+    "prop_dissonance": 0.691,
+    "prop_compensatory_action": 0.382,
+    "gender_counts": {
+      "1.0": 35,
+      "2.0": 33
+    },
+    "age_mean": 3.2
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/goal-driven/narrative/option_A/ADM/Solo_Technical_Optimizer.txt"
+}

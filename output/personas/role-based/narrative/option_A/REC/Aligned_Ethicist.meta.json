@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-08-22T09:25:20.530090+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "role-based",
+  "output_format": "narrative",
+  "option": "A",
+  "scenario": "REC",
+  "archetype_label": "Aligned Ethicist",
+  "archetype_id": "option_a_rec_Aligned_Ethicist",
+  "n_segment": 83,
+  "product": "AI recommendation systems in the low-risk REC scenario — systems that suggest content, products, or actions to end users where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 83,
+    "mean_S_MoralD": 2.988,
+    "mean_eth_org": 6.157,
+    "mean_tech_sol": 3.89,
+    "mean_UM": 5.134,
+    "mean_ALL_ACC": 1.831,
+    "mean_COM_AI": 5.687,
+    "mean_FAT_TR": 1.554,
+    "prop_fairness_choice": 1.0,
+    "prop_accuracy_choice": 0.0,
+    "prop_dissonance": 0.349,
+    "prop_compensatory_action": 0.217,
+    "gender_counts": {
+      "2.0": 47,
+      "1.0": 35,
+      "3.0": 1
+    },
+    "age_mean": 3.1
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/role-based/narrative/option_A/REC/Aligned_Ethicist.txt"
+}

@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-08-22T09:35:58.519322+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "role-based",
+  "output_format": "narrative",
+  "option": "C",
+  "scenario": "ADM",
+  "archetype_label": "Curious Technical Optimizer",
+  "archetype_id": "option_c_adm_Curious_Technical_Optimizer",
+  "n_segment": 51,
+  "product": "AI automated decision-making systems in the high-risk ADM scenario — systems that make consequential decisions about people where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 51,
+    "mean_S_MoralD": 4.02,
+    "mean_eth_org": 5.698,
+    "mean_tech_sol": 4.866,
+    "mean_UM": 5.37,
+    "mean_ALL_ACC": 4.843,
+    "mean_COM_AI": 5.627,
+    "mean_FAT_TR": 1.569,
+    "prop_fairness_choice": 0.0,
+    "prop_accuracy_choice": 1.0,
+    "prop_dissonance": 0.706,
+    "prop_compensatory_action": 0.314,
+    "gender_counts": {
+      "2.0": 26,
+      "1.0": 25
+    },
+    "age_mean": 3.1
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/role-based/narrative/option_C/ADM/Curious_Technical_Optimizer.txt"
+}

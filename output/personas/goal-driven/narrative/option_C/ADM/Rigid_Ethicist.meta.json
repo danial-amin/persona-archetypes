@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-08-22T09:24:22.773876+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "goal-driven",
+  "output_format": "narrative",
+  "option": "C",
+  "scenario": "ADM",
+  "archetype_label": "Rigid Ethicist",
+  "archetype_id": "option_c_adm_Rigid_Ethicist",
+  "n_segment": 75,
+  "product": "AI automated decision-making systems in the high-risk ADM scenario — systems that make consequential decisions about people where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 75,
+    "mean_S_MoralD": 3.653,
+    "mean_eth_org": 4.816,
+    "mean_tech_sol": 4.087,
+    "mean_UM": 3.82,
+    "mean_ALL_ACC": 2.44,
+    "mean_COM_AI": 5.133,
+    "mean_FAT_TR": 1.387,
+    "prop_fairness_choice": 1.0,
+    "prop_accuracy_choice": 0.0,
+    "prop_dissonance": 0.493,
+    "prop_compensatory_action": 0.213,
+    "gender_counts": {
+      "2.0": 50,
+      "1.0": 25
+    },
+    "age_mean": 2.6
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/goal-driven/narrative/option_C/ADM/Rigid_Ethicist.txt"
+}

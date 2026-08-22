@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-08-22T09:22:53.994416+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "goal-driven",
+  "output_format": "narrative",
+  "option": "C",
+  "scenario": "REC",
+  "archetype_label": "Rigid Ethicist",
+  "archetype_id": "option_c_rec_Rigid_Ethicist",
+  "n_segment": 59,
+  "product": "AI recommendation systems in the low-risk REC scenario — systems that suggest content, products, or actions to end users where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 59,
+    "mean_S_MoralD": 3.43,
+    "mean_eth_org": 4.919,
+    "mean_tech_sol": 3.938,
+    "mean_UM": 3.841,
+    "mean_ALL_ACC": 2.136,
+    "mean_COM_AI": 5.051,
+    "mean_FAT_TR": 1.424,
+    "prop_fairness_choice": 1.0,
+    "prop_accuracy_choice": 0.0,
+    "prop_dissonance": 0.322,
+    "prop_compensatory_action": 0.136,
+    "gender_counts": {
+      "2.0": 40,
+      "1.0": 19
+    },
+    "age_mean": 2.7
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/goal-driven/narrative/option_C/REC/Rigid_Ethicist.txt"
+}

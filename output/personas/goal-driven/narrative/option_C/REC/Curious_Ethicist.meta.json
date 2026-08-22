@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-08-22T09:22:07.541341+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "goal-driven",
+  "output_format": "narrative",
+  "option": "C",
+  "scenario": "REC",
+  "archetype_label": "Curious Ethicist",
+  "archetype_id": "option_c_rec_Curious_Ethicist",
+  "n_segment": 95,
+  "product": "AI recommendation systems in the low-risk REC scenario — systems that suggest content, products, or actions to end users where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 95,
+    "mean_S_MoralD": 2.997,
+    "mean_eth_org": 5.547,
+    "mean_tech_sol": 3.791,
+    "mean_UM": 5.363,
+    "mean_ALL_ACC": 1.774,
+    "mean_COM_AI": 5.316,
+    "mean_FAT_TR": 1.442,
+    "prop_fairness_choice": 1.0,
+    "prop_accuracy_choice": 0.0,
+    "prop_dissonance": 0.368,
+    "prop_compensatory_action": 0.2,
+    "gender_counts": {
+      "2.0": 54,
+      "1.0": 40,
+      "3.0": 1
+    },
+    "age_mean": 3.3
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/goal-driven/narrative/option_C/REC/Curious_Ethicist.txt"
+}

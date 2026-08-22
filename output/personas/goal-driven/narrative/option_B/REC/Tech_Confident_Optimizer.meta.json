@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-08-22T09:19:33.411968+00:00",
+  "model": "claude-opus-4-7",
+  "paradigm": "goal-driven",
+  "output_format": "narrative",
+  "option": "B",
+  "scenario": "REC",
+  "archetype_label": "Tech-Confident Optimizer",
+  "archetype_id": "option_b_rec_Tech_Confident_Optimizer",
+  "n_segment": 103,
+  "product": "AI recommendation systems in the low-risk REC scenario — systems that suggest content, products, or actions to end users where developers must balance accuracy and fairness in design choices.",
+  "summary_statistics": {
+    "n": 103,
+    "mean_S_MoralD": 4.692,
+    "mean_eth_org": 5.586,
+    "mean_tech_sol": 5.571,
+    "mean_UM": 4.443,
+    "mean_ALL_ACC": 4.67,
+    "mean_COM_AI": 5.592,
+    "mean_FAT_TR": 1.524,
+    "prop_fairness_choice": 0.0,
+    "prop_accuracy_choice": 1.0,
+    "prop_dissonance": 0.641,
+    "prop_compensatory_action": 0.402,
+    "gender_counts": {
+      "2.0": 54,
+      "1.0": 48,
+      "3.0": 1
+    },
+    "age_mean": 3.2
+  },
+  "out_path": "/Users/danialamin/Documents/Git-DA-p/persona-archetypes/output/personas/goal-driven/narrative/option_B/REC/Tech_Confident_Optimizer.txt"
+}
